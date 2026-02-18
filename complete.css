@@ -1,0 +1,29 @@
+body{
+    background-image: url(./moon-3199541_1280.jpg);
+    background-size: cover;
+    color: white;
+    font-family: "Candara";
+}
+section{
+    backdrop-filter: blur(20px);
+    margin: 100px 400px 100px 400px;
+    padding: 50px;
+    border-radius: 50px;
+    box-shadow: 0px 10px 35px rgb(0, 0, 0.2);
+}
+img{
+    margin-left: 150px;
+}
+h1{
+    font-size: 35px;
+    font-weight: bolder;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: "Century Gothic";
+    margin-top: 10px;
+    color: rgb(255, 255, 255);
+}
+p{
+    text-align: center;
+    font-size: 18px;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./forms.css">
+    <title>Create Account</title>
+</head>
+<body>
+    <section>
+        <img src="./Ticktok DP.png" alt="rowel logo" width="75" height="75">
+        <h1>Create your Account</h1>
+        <form action="./complete.html">
+            <label>First Name</label><br>
+            <input type="text" placeholder="Enter your first name" required class="space"><br><br>
+            <label>Middle Name</label><br>
+            <input type="text" placeholder="Enter your middle name" required class="space"><br><br>
+            <label>Last Name</label><br>
+            <input type="text" placeholder="Enter your last name" required class="space"><br><br>
+            <label>Gender</label><br>
+            <input type="radio" name="gender"><label>Male</label>
+            <input type="radio" name="gender"><label>Female</label><br><br>
+            <label>Region of Origin</label><br>
+            <select name="Region" id="Region_Select" required>
+                <option value="North">North</option>
+                <option value="North-East">North-East</option>
+                <option value="East">East</option>
+                <option value="South-East">South-East</option>
+                <option value="South">South</option>
+                <option value="South-West">South-West</option>
+                <option value="West">West</option>
+                <option value="North-West">North-West</option>
+            </select><br><br>
+            <label>Phone Number</label><br>
+            <input type="number" placeholder="Enter your phone number" required class="space"><br><br>
+            <label>Date of Birth</label><br>
+            <input type="date" required class="date"><br><br>
+            <label>Address</label><br>
+            <input type="text" placeholder="Town-City-State-Country" required class="space"><br><br>
+            <label>E-mail</label><br>
+            <input type="email" placeholder="Create e-mail address" required class="space"><br><br>
+            <label>Password</label><br>
+            <input type="password" placeholder="Create your password" minlength="8" required class="space"><br><br>
+            <label>Confirm your Password</label><br>
+            <input type="password" placeholder="Re-enter your password" minlength ="8" required class="space"><br><br>
+            <input type="reset" class="reset">
+            <input type="submit" value="Create Account" class="submit">
+        </form>
+    </section>
+</body>
+</html>
