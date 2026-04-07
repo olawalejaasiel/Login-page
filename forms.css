@@ -4,9 +4,9 @@ body{
     color: white;
     font-family: "Candara";
 }
-section{
+.form{
     backdrop-filter: blur(20px);
-    margin: 100px 400px 100px 400px;
+    margin: 100px 400px 30px 400px;
     padding: 50px;
     border-radius: 50px;
     box-shadow: 0px 10px 35px rgb(0, 0, 0.2);
@@ -85,4 +85,58 @@ select{
 }
 .submit:active{
     transform: scale(80%);
+}
+
+.social{
+    backdrop-filter: blur(20px);
+    margin: 0px 400px 100px 400px;
+    padding: 15px 0px 15px 0px;
+    border-radius: 50px;
+    box-shadow: 0px 10px 35px rgb(0, 0, 0.2);
+    display: flex;
+    flex: 1;
+    justify-content: space-evenly;
+    justify-self: center;
+    width: fit-content;
+}
+body .social div{
+    white-space: nowrap;/* Prevents text from wrapping*/
+    position: relative;
+    overflow: hidden;
+}
+.f, .i, .t, .w, .x{
+    width: 1.5%;
+    transition: 0.5s ease;
+    padding: 10px;
+    border-radius: 50px;
+    text-align: center;
+}
+.f:hover{
+    width: 30%;
+    background-color: rgb(100, 97, 97);
+}
+.i:hover{
+    width: 32%;
+    background-color: rgb(100, 97, 97);
+}
+.t:hover{
+    width: 18%;
+    background-color: rgb(100, 97, 97);
+}
+.w:hover{
+    width: 18%;
+    background-color: rgb(100, 97, 97);
+}
+.x:hover{
+    width: 18%;
+    background-color: rgb(100, 97, 97);
+}
+body .social div a{
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+}
+body .social div a i{
+    margin-right: 5px;
+    font-size: 20px;
 }
